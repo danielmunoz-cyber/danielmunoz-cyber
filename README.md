@@ -73,13 +73,6 @@ I build web platforms for media and broadcast teams: fast, dependable products t
 
 ---
 
-### 📊 GitHub stats
-
-<p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=danielmunoz-cyber&show_icons=true&hide_border=true&title_color=2B4C7E&icon_color=2B4C7E" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danielmunoz-cyber&layout=compact&hide_border=true&title_color=2B4C7E" />
-</p>
-
 ### 🔗 Links
 
-[LinkedIn](#) · [Portfolio](#) · [Email](mailto:danielmunozwork04@gmail.com)
+[Email](mailto:danielmunozwork04@gmail.com)
