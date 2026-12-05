@@ -75,4 +75,4 @@ I build web platforms for media and broadcast teams: fast, dependable products t
 
 ### 🔗 Links
 
-[GitHub](https://github.com/danielmunoz-cyber) · [Email](mailto:danielmunozwork04@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/daniel-munoz-134980416/) · [GitHub](https://github.com/danielmunoz-cyber) · [Email](mailto:danielmunozwork04@gmail.com)
