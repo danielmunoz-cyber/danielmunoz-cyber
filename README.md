@@ -1,4 +1,4 @@
-<h1 align="left">Hi, I'm Daniel Munoz 👋</h1>
+<h1 align="left">Hi, I'm Daniel Munoz 👋</h1>h1>
 
 **Full Stack Developer** · Santa Monica, California, USA
 
@@ -70,9 +70,72 @@ I build web platforms for media and broadcast teams: fast, dependable products t
 | [**HireYard**](https://yardhire.app) | A marketplace for hiring verified tradespeople in Jamaica, with quotes, bookings, reviewed profiles and badges, and no platform fee on either side. | Next.js |
 | [**EquiPassr**](https://equipassr.com) | One QR code per horse: scan it at the gate and the full records load in seconds, even offline, with background sync and role-based access. | React Native, PWA, Node.js |
 | [**X-Park Airport**](https://x-parkairport.de) | A German and English marketplace for shuttle, valet and terminal parking at major German airports, with Stripe checkout and provider portals. | Next.js, PostgreSQL, Docker, Stripe |
+| [**Write Club**](https://writeklub.com) | A live platform where screenwriters upload scripts, review each other in judged bouts and tournaments, earn vouchers, and climb a public leaderboard. | Next.js, React, Node.js, PostgreSQL, S3-compatible storage |
 
 ---
 
 ### 🔗 Links
 
 [LinkedIn](https://www.linkedin.com/in/daniel-munoz-134980416/) · [GitHub](https://github.com/danielmunoz-cyber) · [Email](mailto:danielmunozwork04@gmail.com)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
